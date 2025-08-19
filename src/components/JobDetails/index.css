@@ -1,0 +1,74 @@
+.jobDetails {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 30px;
+  background-color: black;
+  color: white;
+  min-height: 100vh;
+}
+.insidee {
+  background-color: #202020;
+  border: solid 2px white;
+  padding: 30px;
+  color: white;
+  width: 80%;
+  border-radius: 20px;
+}
+.card {
+  background-color: #202020;
+  padding: 20px;
+  border: solid 2px white;
+  border-radius: 20px;
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  margin: 10px;
+}
+
+.skills-container {
+  display: flex;
+  justify-content: flex-start;
+  flex-wrap: wrap;
+  padding: 0px;
+}
+.similar-jobs-container {
+  display: flex;
+  list-style: none;
+}
+
+.sk {
+  display: flex;
+  list-style-type: none;
+  margin-bottom: 40px;
+  width: 30%;
+  gap: 30px;
+  padding: 0px;
+  align-items: center;
+}
+.skill-image {
+  height: 60px;
+  width: 60px;
+}
+.life {
+  display: flex;
+  font-size: 20px;
+}
+.i {
+  width: 30%;
+}
+.back {
+  height: 90vh;
+  color: white;
+  background-color: black;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.lll {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}

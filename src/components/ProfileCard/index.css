@@ -1,0 +1,25 @@
+.profile {
+  background-image: url('https://assets.ccbp.in/frontend/react-js/profile-bg.png');
+  background-size: cover;
+  width: 300px;
+
+  padding: 20px;
+  border-radius: 20px;
+  height: 250px;
+}
+.failureP {
+  display: flex;
+  height: 250px;
+  width: 300px;
+  justify-content: center;
+  align-items: center;
+}
+.retry {
+  background-color: #4f46e5;
+  color: white;
+  border: solid 1px transparent;
+  min-width: 100px;
+  border-radius: 10px;
+  padding: 10px 14px;
+  font-weight: bold;
+}

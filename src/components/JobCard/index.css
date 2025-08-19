@@ -1,0 +1,34 @@
+.topp {
+  display: flex;
+}
+.job-Card {
+  list-style: none;
+  padding: 20px;
+  margin-left: 0px;
+  background-color: rgb(47, 38, 26);
+  border-radius: 20px;
+  margin: 10px;
+  color: white;
+}
+.hhh {
+  color: white;
+}
+.link-item {
+  text-decoration: none;
+}
+.below-top {
+  display: flex;
+  justify-content: space-between;
+}
+.leftt {
+  display: flex;
+  gap:30px;
+}
+.star-icon {
+  color: rgb(241, 241, 52);
+}
+.company-logo {
+  height: 100px;
+  width: 100px;
+  margin: 10px;
+}

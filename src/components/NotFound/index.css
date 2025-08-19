@@ -1,0 +1,14 @@
+.not-found-container {
+  height: 100vh;
+  background-color: black;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+
+  align-items: center;
+  color: white;
+}
+.nfimage {
+  height: 300px;
+  width: 300px;
+}

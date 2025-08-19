@@ -1,0 +1,96 @@
+.left {
+  width: 30%;
+  padding: 20px;
+  gap: 20px;
+}
+.right {
+  width: 70%;
+  padding: 20px;
+}
+.jobs {
+  background-color: black;
+  min-height: 100vh;
+  display: flex;
+  padding: 20px;
+}
+input[type='search']:focus {
+  outline: none;
+  border: none;
+  box-shadow: none;
+}
+.e {
+  color: white;
+}
+.bg {
+  background-color: #f9f9f9;
+  padding: 20px;
+  min-height: 100vh;
+  font-family: 'Roboto', sans-serif;
+}
+
+ul {
+  list-style: none;
+  padding-left: 0;
+}
+
+li {
+  margin-bottom: 10px;
+}
+
+.jobs-list {
+  margin-top: 30px;
+}
+
+.jobs-list li {
+  border: 1px solid #e2e8f0;
+  padding: 15px;
+  border-radius: 8px;
+  margin-bottom: 15px;
+  background-color: #fff;
+  transition: box-shadow 0.2s ease;
+}
+
+.jobs-list li:hover {
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.search-container {
+  display: flex;
+  align-items: center;
+  border: solid 1px rgb(238, 238, 238);
+  border-radius: 10px;
+  background-color: white;
+  padding: 5px;
+  width: 60%;
+}
+
+.search-icon {
+  font-size: 17px;
+  background-color: transparent;
+  border: none;
+}
+.no-jobs-container {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  align-items: center;
+  justify-content: center;
+}
+.no-jobs {
+  color: white;
+}
+label {
+  font-size: 18px;
+  gap: 10px;
+}
+li {
+  list-style: none;
+}
+ul {
+  padding-top: 0px;
+}
+.search {
+  width: 100%;
+  padding: 5px;
+  border: none;
+}
